@@ -1,16 +1,19 @@
-### Hi there 👋
+# 香肠梨头汤
 
-<!--
-**lixiangisgameover/lixiangisgameover** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+来自浙江，平时喜欢折腾 Android、自动化脚本和一些小工具。
 
-Here are some ideas to get you started:
+- 🔭 最近在做：把散落在本地的项目整理出来，慢慢往外发
+- 🧰 常用的：Kotlin · Python · Node.js · Shell
+- 🎧 兴趣：Android 自动化 · 音频 / 音乐工具 · 一点 AI 小实验
+- 📫 联系我：lixiangisgameover@qq.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 项目
+
+| 仓库 | 说明 |
+| --- | --- |
+| [rkscalculator](https://github.com/lixiangisgameover/rkscalculator) | Phigros RKS 计算器 |
+| [lixiangisgameover](https://github.com/lixiangisgameover/lixiangisgameover) | 这个主页 |
+
+---
+
+<sub>慢慢更新中 🐟</sub>
